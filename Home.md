@@ -49,7 +49,17 @@ For CSV files, JavaScript employs the FileReader API to read the file content as
 <a name="data-display"></a>
 ## 4. Data Display
 
-The process of reading the file and parsing the data is implemented using libraries like PapaParse for CSVs and SheetJS for Excel files. The data is dynamically generated into a table with HTML to display the content, providing users with a clear and organized view of the uploaded data.
+Data Display using HTML and Dynamic Table Generation:
+
+#### Table Creation: 
+JavaScript dynamically generates an HTML table structure to display the parsed data. This is achieved by creating table elements using the Document Object Model (DOM) API.
+
+#### Header and Row Creation:
+For both CSV and Excel data, JavaScript iterates over the headers and rows of the parsed data. For each header, an element is created and appended to the table's header row. Similarly, for each row of data, an element is created, and corresponding cell data is appended based on the parsed values.
+
+#### Table Population: 
+After constructing the table structure, JavaScript appends it to the designated table container in the HTML document. This ensures that the parsed data is visually represented in a tabular format within the user interface, facilitating easy analysis and interpretation.
+
 
 ---
 
