@@ -66,18 +66,60 @@ After constructing the table structure, JavaScript appends it to the designated 
 <a name="styling"></a>
 ## 5. Styling
 
-CSS and Bootstrap are used to style the table and the overall page, focusing on creating a responsive and visually appealing layout. The application is designed to be visually engaging and accessible across various devices and screen sizes.
+#### Bootstrap Grid System:
+The layout structure of the page utilizes Bootstrap's grid system, ensuring responsiveness across various screen sizes.
+Containers, rows, and columns are used to organize content and maintain proper alignment.
+
+#### Background and Card Styling:
+- The background image of a Waterdrop adds visual interest to the page while maintaining readability.
+- Cards with rounded corners and a light background color, provide a clean and modern look to the upload section.
+
+#### Form Controls:
+- The file input field and upload button are styled using Bootstrap's form control and button classes, ensuring consistency with Bootstrap's design language.
+- Responsive classes (mb-3, mt-4) are applied to adjust spacing between elements based on screen size, maintaining a balanced layout.
+
+#### Table Styling:
+- The table is styled using Bootstrap's table and table-bordered classes, giving it a clean and structured appearance.
+- Table cells (th, td) have consistent padding and border styling, ensuring readability and visual consistency.
+- White-space property is set to nowrap to prevent text wrapping in table cells, especially on smaller screens.
+
+#### Responsive Design:
+- Media queries are used to adjust the layout and styling based on screen size. For example, padding and button width are modified for smaller screens.
+- The overflow-x: auto; property ensures horizontal scrolling on smaller screens when the table exceeds the viewport width, preventing content from being cut off.
+
+#### Font and Color Scheme:
+- The default font family (Arial, sans-serif) ensures readability across different devices and browsers.
+- Bootstrap's primary color is used for buttons, adding visual contrast and guiding user interaction.
+
+#### Accessibility and Readability:
+- The combination of background image and content color ensures sufficient contrast for readability.
+- Labels for form elements and proper use of semantic HTML elements enhance accessibility for users of assistive technologies.
+
 
 ---
 
 <a name="version-control"></a>
 ## 6. Version Control
 
-Git is used for version control, allowing for the management of project changes and collaboration among team members. GitHub is utilized for hosting the repository, providing a centralized platform for code storage, collaboration, and revision tracking.
+#### Git for Version Control:
+- Git was used locally to track changes and manage versions of the project.
+- The project directory was initialized as a Git repository using git init.
+- Regular commits were made to save changes to the repository. Each commit encapsulated a logical unit of work, such as implementing a feature, fixing a bug, or refactoring code.
+- Descriptive commit messages were used to provide context and clarity about the changes made in each commit.
+
+#### GitHub for Remote Hosting:
+- The local Git repository was connected to a remote repository hosted on GitHub.
+- The remote repository served as a central location for storing the project files and tracking changes collaboratively.
+- Project files were pushed from the local repository to the remote repository using git push.
+
+#### Revision Tracking and History:
+- Git's version control capabilities enabled comprehensive revision tracking and history management.
+- The commit history provided a chronological record of all changes made to the project, including details such as the author, timestamp, and commit message.
+
 
 ---
 
 <a name="conclusion"></a>
 ## 7. Conclusion
 
-In conclusion, the Excel Upload application provides users with a convenient and efficient way to upload and view CSV or Excel files. Through effective file processing, data display, and styling, the application delivers a seamless user experience. Leveraging version control with Git and GitHub ensures the project's integrity and facilitates collaboration among developers.
+In conclusion, the Excel Upload application provides users with a convenient and efficient way to upload and view CSV or Excel files. Through effective file processing, data display, and styling, the application delivers a seamless user experience. Leveraging version control with Git and GitHub ensures the project's integrity and facilitates future collaboration with other developers.
